@@ -38,3 +38,15 @@ czbi peartreegames/topiary
 
 Last updated 2023-08-02
 
+# zigmod
+
+https://github.com/nektro/zigmod
+
+Requires Zig 0.11.*
+
+```
+czbi nektro/zigmod
+```
+
+Last updated 2023-08-02
+
