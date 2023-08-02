@@ -23,6 +23,8 @@ rtx use zig@0.10.1
 czbi booniepepper/findup
 ```
 
+Similar things can be done with other Zig version managers.
+
 ## HEAD of the project is not stable
 
 Sometimes the "HEAD," or the most recent commit, of a repository is not a buildable
