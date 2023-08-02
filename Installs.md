@@ -14,6 +14,7 @@ czbi booniepepper/czbi
 
 Last updated 2023-08-02
 
+
 # dt
 
 https://dt.plumbing
@@ -26,6 +27,20 @@ czbi booniepepper/dt
 
 Last updated 2023-08-02
 
+
+# habu
+
+https://github.com/schmee/habu
+
+Requires Zig 0.11.*
+
+```
+czbi schmee/habu
+```
+
+Last updated 2023-08-02
+
+
 # topiary (topi-cli)
 
 https://github.com/peartreegames/topiary
@@ -37,6 +52,7 @@ czbi peartreegames/topiary
 ```
 
 Last updated 2023-08-02
+
 
 # zigmod
 
