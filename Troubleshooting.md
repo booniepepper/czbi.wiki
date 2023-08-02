@@ -1,6 +1,8 @@
 # Failed clones
 
-Please [submit an issue](https://github.com/booniepepper/czbi/issues). 
+If "install git" is not enough to fix your problem, Please [submit an issue](https://github.com/booniepepper/czbi/issues)
+and include as much detail as possible. How to reproduce a failure, what operating system
+is being used, or error messages are all very useful information.
 
 # Failed `zig build`
 
