@@ -1,0 +1,40 @@
+A list of known installs.
+
+Please keep the list alphabetical, and include "Last updated at YYYY-MM-DD" in each section.
+
+---
+
+# czbi
+
+Yes it can install itself!
+
+```
+czbi booniepepper/czbi
+```
+
+Last updated 2023-08-02
+
+# dt
+
+https://dt.plumbing
+
+Requires Zig 0.11.*
+
+```
+czbi booniepepper/dt
+```
+
+Last updated 2023-08-02
+
+# topiary (topi-cli)
+
+https://github.com/peartreegames/topiary
+
+Requires Zig 0.11.*
+
+```
+czbi peartreegames/topiary
+```
+
+Last updated 2023-08-02
+
