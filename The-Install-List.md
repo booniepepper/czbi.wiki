@@ -1,4 +1,7 @@
-A list of known installs.
+A list of known installable software.
+
+Where appropriate, include any fiddling that may need to be done (like initializing git submodules)
+in order to make a project installable.
 
 Please keep the list alphabetical, and include "Last updated at YYYY-MM-DD" in each section.
 
