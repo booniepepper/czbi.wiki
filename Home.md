@@ -4,4 +4,4 @@ Welcome to the czbi wiki!
 2. [Troubleshooting](Troubleshooting)
 3. [Forks](Forks)
 
-Please please please update this wiki when you know something this wiki doesn't!
+Please please please **update this wiki** when you know something this wiki doesn't!
